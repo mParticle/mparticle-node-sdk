@@ -6,7 +6,7 @@ This is the mParticle Node SDK - use it to send your data to the [mParticle plat
 
 ### Requirements
 
-Node JS 4.2.2 or later.
+Node.js 22 or later.
 
 ### Installation
 

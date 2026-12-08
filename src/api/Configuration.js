@@ -24,7 +24,7 @@
 
     _this.encodedHeader = function() {
       if(_this.api_key && _this.api_secret) {
-        return 'Basic ' + new Buffer(_this.api_key + ':' + _this.api_secret).toString('base64');
+        return 'Basic ' + Buffer.from(_this.api_key + ':' + _this.api_secret).toString('base64');
       }
 
       return '';
