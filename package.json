@@ -1,6 +1,6 @@
 {
   "name": "mparticle",
-  "version": "1.0.8",
+  "version": "1.1.0",
   "description": "Node SDK for the mParticle HTTP API",
   "license": "Apache-2.0",
   "main": "src/mparticle.js",
@@ -19,6 +19,6 @@
     "glob": "^15.0.2"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=16"
   }
 }

@@ -6,7 +6,7 @@ This is the mParticle Node SDK - use it to send your data to the [mParticle plat
 
 ### Requirements
 
-Node.js 22 or later.
+Node.js 16 or later. Node.js 16, 18 and 20 are end-of-life and receive no security updates, so use Node.js 22 or later where you can.
 
 ### Installation
 
